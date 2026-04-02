@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Noise Profiles of IBM Hardwares Available in Qiskit Aer"
+authors:
+  - family-names: Pokharel
+    given-names: Atit
+date-released: 2026-04-01
+url: https://github.com/atitpokharel/quantum-noise
